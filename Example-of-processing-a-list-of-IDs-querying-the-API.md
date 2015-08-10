@@ -9,10 +9,10 @@ You can automize this using loops, e.g. in bash:
     for i in $(cat idList.txt); do
             curl -s "http://lobid.org/resource?id=$i&type=http://purl.org/ontology/bibo/Journal" |
             grep -v '#totalResults":0' |
-            sed -e 's#.*\(hbzId\)":"\(\w\w[0-9]\{9\}\).*#\2#g' >> idListOfCheckedType.txt
+            sed -e 's#.*\(hbzId\)":"\(\w\w[0-9]\{9\}\).*#\2#g'
     done
 
-where you get the IDs residing in the file `idList`. Note that the file must be properly formatted, that is one ID per line. You may also make this formatting automatically like this:
+where you get the IDs residing in the file `idList`. Note that the file must be properly formatted, that is one ID per line. You may also make this formatting automatically and write the result to `idListOfCheckedType.txt` like this:
 
     #!/bin/bash
     for i in $(
