@@ -3,6 +3,8 @@ If there is need to manually start services: here is a how to.
 
 (see how monit does it at `root@quaoar1:~#/etc/monit/conf.d/play-instances.rc`)
 
+If manual starting does not help, you may want to restart the server (as `root` do: `shutdown -r now`. In worst case, call the IT so that they can pull the trigger and start the trigger again ). Normally everything will come up automatically. If there is a case like e.g. hard disk is full, you would have to search for big files which can be deleted: use `df -h` to identify the hard disk in question. Change to the root of the hard disk and run `ncdu` to identify big files and remove them if these are old log files.
+
 First, login to the server: `ssh sol@quaoar1` for production, `ssh sol@quaoar2` for stage/fallback.
 
 
