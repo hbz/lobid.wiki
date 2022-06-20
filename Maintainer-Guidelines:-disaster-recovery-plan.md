@@ -15,6 +15,10 @@ First, login to the server: `ssh sol@quaoar1` for production, `ssh sol@quaoar2` 
 ```
 Read https://github.com/hbz/lobid-resources/wiki/Maintaining-Alma.lobid-API for more background and hints.
 
+## lobid-gnd
+```
+/home/sol/git/lobid-gnd/monit_restart.sh lobid-gnd start 7100
+```
 
 ## lobid-resources
 
